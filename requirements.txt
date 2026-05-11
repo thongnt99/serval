@@ -1,0 +1,15 @@
+torch>=2.3.0
+transformers>=4.46.0
+datasets>=2.20.0
+tqdm>=4.66.0
+numpy>=1.26.0
+pillow>=10.4.0
+
+# Retrieval evaluation
+ir-measures>=0.3.0
+bm25s>=0.2.0
+PyStemmer>=2.2.0
+
+# Generation backends (install the one you need)
+# vllm>=0.7.0        # For Qwen2.5-VL generation
+# lmdeploy>=0.6.0    # For InternVL3 generation
